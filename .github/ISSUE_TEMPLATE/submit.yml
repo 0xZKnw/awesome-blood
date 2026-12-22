@@ -1,0 +1,49 @@
+name: Get featured
+description: Suggest an app, library, tool or learning resource for Awesome Blood.
+title: "[Submission] "
+labels: ["submission"]
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Public project URL
+      placeholder: https://github.com/owner/project
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Web apps
+        - Desktop apps
+        - Mobile apps
+        - Games
+        - Command line
+        - Servers and APIs
+        - Libraries
+        - Developer tools
+        - Learning
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What can people do with it?
+      description: Write a short sentence for the list. If you selected Other, suggest a category too.
+    validations:
+      required: true
+  - type: textarea
+    id: blood
+    attributes:
+      label: How does it use or support Blood?
+      description: Link to relevant code, docs or a demo if available.
+    validations:
+      required: true
