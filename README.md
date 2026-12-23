@@ -28,6 +28,9 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 ## Libraries
 
 - [Blood UI](https://github.com/anomalyco/blood/tree/HEAD/pkg/ui) — Build native interfaces with Blood's UI library.
+- [bpe](https://github.com/superintelligenceco/bpe) — Tokenize text with tiktoken-compatible BPE encodings (`cl100k_base`, `o200k_base`, `r50k_base`) and train custom vocabularies in pure Blood.
+- [hnsw](https://github.com/superintelligenceco/hnsw) — Run SIMD-accelerated approximate nearest-neighbor vector search with f32 FMA and i8x16 SQ8 quantization.
+- [uuid](https://github.com/superintelligenceco/uuid) — Generate, parse, and format RFC 9562 UUIDs (v4/v5/v7), ULIDs, and NanoIDs with zero heap allocations.
 - [wikilink](https://github.com/raythurman2386/blood-wikilink) — Parse Obsidian-style links in Markdown while skipping inline and fenced code.
 
 ## Developer tools
