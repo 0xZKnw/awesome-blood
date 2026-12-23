@@ -33,6 +33,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 ## Developer tools
 
 - [bbench](https://github.com/anomalyco/blood/tree/HEAD/apps/bbench) — Benchmark command-line programs and system performance.
+- [blood-repl](https://github.com/MoviaQ/blood-repl) — Type Blood expressions and definitions one line at a time in an interactive REPL.
 - [Editor integrations](https://github.com/anomalyco/blood/tree/HEAD/editors) — Set up Blood syntax support in Neovim, VS Code or Zed.
 
 ## Learning
